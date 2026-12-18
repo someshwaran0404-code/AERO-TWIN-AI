@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.lnk
+
+# Generated outputs (reports, screenshots, exports)
+output/*
+!output/.gitkeep
+
+# User preferences are machine-specific
+config/user_settings.json
+
+# Raw NASA archive and trained binary models are not redistributed
+data/raw/
+data/models/*.joblib
+
+# Logs
+*.log

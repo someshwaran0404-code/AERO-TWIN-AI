@@ -1,0 +1,649 @@
+{
+  "schema_version": "1.0",
+  "notes": [
+    "NASA C-MAPSS channel definitions follow the published C-MAPSS documentation (Saxena et al., PHM08) and the column order of the distributed train/test files.",
+    "NASA values are stored in the units published by NASA (deg R, psia, rpm, pps/psi, lbm/s). No unit conversion is applied to the raw dataset; the UI labels the units explicitly.",
+    "Custom-dataset parameters are normalised to the SI units declared in canonical_parameters. Conversions are applied only after the user confirms the mapping and unit."
+  ],
+  "nasa": {
+    "operational_settings": [
+      {
+        "column": "setting_1",
+        "symbol": "op1",
+        "description": "Operational setting 1",
+        "unit": "-"
+      },
+      {
+        "column": "setting_2",
+        "symbol": "op2",
+        "description": "Operational setting 2",
+        "unit": "-"
+      },
+      {
+        "column": "setting_3",
+        "symbol": "op3",
+        "description": "Operational setting 3",
+        "unit": "-"
+      }
+    ],
+    "sensors": [
+      {
+        "column": "s1",
+        "symbol": "T2",
+        "description": "Total temperature at fan inlet",
+        "unit": "deg R",
+        "plausible_range": [
+          400,
+          600
+        ]
+      },
+      {
+        "column": "s2",
+        "symbol": "T24",
+        "description": "Total temperature at LPC outlet",
+        "unit": "deg R",
+        "plausible_range": [
+          500,
+          700
+        ]
+      },
+      {
+        "column": "s3",
+        "symbol": "T30",
+        "description": "Total temperature at HPC outlet",
+        "unit": "deg R",
+        "plausible_range": [
+          1150,
+          1700
+        ]
+      },
+      {
+        "column": "s4",
+        "symbol": "T50",
+        "description": "Total temperature at LPT outlet",
+        "unit": "deg R",
+        "plausible_range": [
+          950,
+          1500
+        ]
+      },
+      {
+        "column": "s5",
+        "symbol": "P2",
+        "description": "Pressure at fan inlet",
+        "unit": "psia",
+        "plausible_range": [
+          3,
+          18
+        ]
+      },
+      {
+        "column": "s6",
+        "symbol": "P15",
+        "description": "Total pressure in bypass duct",
+        "unit": "psia",
+        "plausible_range": [
+          4,
+          26
+        ]
+      },
+      {
+        "column": "s7",
+        "symbol": "P30",
+        "description": "Total pressure at HPC outlet",
+        "unit": "psia",
+        "plausible_range": [
+          100,
+          620
+        ]
+      },
+      {
+        "column": "s8",
+        "symbol": "Nf",
+        "description": "Physical fan speed",
+        "unit": "rpm",
+        "plausible_range": [
+          1800,
+          2500
+        ]
+      },
+      {
+        "column": "s9",
+        "symbol": "Nc",
+        "description": "Physical core speed",
+        "unit": "rpm",
+        "plausible_range": [
+          7500,
+          9500
+        ]
+      },
+      {
+        "column": "s10",
+        "symbol": "epr",
+        "description": "Engine pressure ratio (P50/P2)",
+        "unit": "-",
+        "plausible_range": [
+          0.85,
+          1.45
+        ]
+      },
+      {
+        "column": "s11",
+        "symbol": "Ps30",
+        "description": "Static pressure at HPC outlet",
+        "unit": "psia",
+        "plausible_range": [
+          30,
+          55
+        ]
+      },
+      {
+        "column": "s12",
+        "symbol": "phi",
+        "description": "Ratio of fuel flow to Ps30",
+        "unit": "pps/psi",
+        "plausible_range": [
+          100,
+          600
+        ]
+      },
+      {
+        "column": "s13",
+        "symbol": "NRf",
+        "description": "Corrected fan speed",
+        "unit": "rpm",
+        "plausible_range": [
+          1900,
+          2500
+        ]
+      },
+      {
+        "column": "s14",
+        "symbol": "NRc",
+        "description": "Corrected core speed",
+        "unit": "rpm",
+        "plausible_range": [
+          7500,
+          8500
+        ]
+      },
+      {
+        "column": "s15",
+        "symbol": "BPR",
+        "description": "Bypass ratio",
+        "unit": "-",
+        "plausible_range": [
+          7.5,
+          12.0
+        ]
+      },
+      {
+        "column": "s16",
+        "symbol": "farB",
+        "description": "Burner fuel-air ratio",
+        "unit": "-",
+        "plausible_range": [
+          0.01,
+          0.04
+        ]
+      },
+      {
+        "column": "s17",
+        "symbol": "htBleed",
+        "description": "Bleed enthalpy",
+        "unit": "-",
+        "plausible_range": [
+          280,
+          450
+        ]
+      },
+      {
+        "column": "s18",
+        "symbol": "Nf_dmd",
+        "description": "Demanded fan speed",
+        "unit": "rpm",
+        "plausible_range": [
+          1800,
+          2500
+        ]
+      },
+      {
+        "column": "s19",
+        "symbol": "PCNfR_dmd",
+        "description": "Demanded corrected fan speed",
+        "unit": "rpm",
+        "plausible_range": [
+          75,
+          110
+        ]
+      },
+      {
+        "column": "s20",
+        "symbol": "W31",
+        "description": "HPT coolant bleed",
+        "unit": "lbm/s",
+        "plausible_range": [
+          8,
+          45
+        ]
+      },
+      {
+        "column": "s21",
+        "symbol": "W32",
+        "description": "LPT coolant bleed",
+        "unit": "lbm/s",
+        "plausible_range": [
+          5,
+          28
+        ]
+      }
+    ],
+    "informative_sensors": [
+      "s2",
+      "s3",
+      "s4",
+      "s7",
+      "s8",
+      "s9",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s17",
+      "s20",
+      "s21"
+    ],
+    "constant_sensors_fd001": [
+      "s1",
+      "s5",
+      "s6",
+      "s10",
+      "s16",
+      "s18",
+      "s19"
+    ],
+    "range_note": "Plausible envelopes covering the published FD001-FD004 fleet data plus margin (validation screen, not control limits)."
+  },
+  "canonical_parameters": {
+    "temperature": {
+      "label": "Gas / Exhaust Temperature",
+      "si_unit": "K",
+      "units": {
+        "K": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "degC": {
+          "factor": 1.0,
+          "offset": 273.15
+        },
+        "degF": {
+          "factor": 0.5555555556,
+          "offset": 255.3722222222
+        },
+        "degR": {
+          "factor": 0.5555555556,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "egt",
+        "egt_c",
+        "egt_k",
+        "t50",
+        "t50_c",
+        "t30",
+        "t24",
+        "t3",
+        "t4",
+        "temperature",
+        "temp",
+        "gas temperature",
+        "exhaust gas temperature",
+        "turbine outlet temperature",
+        "exhaust temperature",
+        "tot"
+      ]
+    },
+    "pressure": {
+      "label": "Gas / Oil Pressure",
+      "si_unit": "Pa",
+      "units": {
+        "Pa": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "kPa": {
+          "factor": 1000.0,
+          "offset": 0.0
+        },
+        "MPa": {
+          "factor": 1000000.0,
+          "offset": 0.0
+        },
+        "bar": {
+          "factor": 100000.0,
+          "offset": 0.0
+        },
+        "psi": {
+          "factor": 6894.757293,
+          "offset": 0.0
+        },
+        "psia": {
+          "factor": 6894.757293,
+          "offset": 0.0
+        },
+        "atm": {
+          "factor": 101325.0,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "p30",
+        "p3",
+        "p50",
+        "pressure",
+        "press",
+        "ps30",
+        "p2",
+        "duct pressure",
+        "compressor outlet pressure",
+        "static pressure"
+      ]
+    },
+    "rpm": {
+      "label": "Shaft / Spool Speed",
+      "si_unit": "rpm",
+      "units": {
+        "rpm": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "1/min": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "rad/s": {
+          "factor": 9.549296586,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "rpm",
+        "nf",
+        "nc",
+        "fan speed",
+        "core speed",
+        "shaft speed",
+        "n1_rpm",
+        "n2_rpm",
+        "speed rpm",
+        "nr"
+      ]
+    },
+    "fuel_flow": {
+      "label": "Fuel Flow",
+      "si_unit": "kg/s",
+      "units": {
+        "kg/s": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "kg/h": {
+          "factor": 0.0002777777778,
+          "offset": 0.0
+        },
+        "g/s": {
+          "factor": 0.001,
+          "offset": 0.0
+        },
+        "lb/h": {
+          "factor": 0.0001259978806,
+          "offset": 0.0
+        },
+        "lb/s": {
+          "factor": 0.45359237,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "fuel flow",
+        "fuel_flow",
+        "fuelflow",
+        "ff",
+        "wf",
+        "fuel rate",
+        "fuel flow rate",
+        "mfb",
+        "fuel consumption"
+      ]
+    },
+    "thrust": {
+      "label": "Net Thrust",
+      "si_unit": "N",
+      "units": {
+        "N": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "kN": {
+          "factor": 1000.0,
+          "offset": 0.0
+        },
+        "lbf": {
+          "factor": 4.448221615,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "thrust",
+        "net thrust",
+        "fn",
+        "gross thrust",
+        "engine thrust",
+        "thrust_n",
+        "thrust_kn"
+      ]
+    },
+    "vibration": {
+      "label": "Vibration (RMS)",
+      "si_unit": "mm/s",
+      "units": {
+        "mm/s": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "in/s": {
+          "factor": 25.4,
+          "offset": 0.0
+        },
+        "m/s": {
+          "factor": 1000.0,
+          "offset": 0.0
+        },
+        "um/s": {
+          "factor": 0.001,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "vibration",
+        "vib",
+        "vibration rms",
+        "vib_rms",
+        "vibration_mm_s",
+        "velocity vibration",
+        "nvh"
+      ]
+    },
+    "engine_speed": {
+      "label": "Engine Speed (N1)",
+      "si_unit": "%",
+      "units": {
+        "%": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "percent": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "fraction": {
+          "factor": 100.0,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "n1",
+        "n1_pct",
+        "n1 percent",
+        "engine speed",
+        "fan speed pct",
+        "spool speed pct",
+        "pcnf",
+        "pcnt",
+        "speed percent",
+        "n1_percent"
+      ]
+    },
+    "altitude": {
+      "label": "Altitude",
+      "si_unit": "m",
+      "units": {
+        "m": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "ft": {
+          "factor": 0.3048,
+          "offset": 0.0
+        },
+        "kft": {
+          "factor": 304.8,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "altitude",
+        "alt",
+        "alt_ft",
+        "altitude_ft",
+        "flight altitude",
+        "flight level",
+        "h"
+      ]
+    },
+    "mach": {
+      "label": "Mach Number",
+      "si_unit": "-",
+      "units": {
+        "-": {
+          "factor": 1.0,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "mach",
+        "mach number",
+        "mn",
+        "ma",
+        "m0"
+      ]
+    },
+    "oil_temperature": {
+      "label": "Oil Temperature",
+      "si_unit": "K",
+      "units": {
+        "K": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "degC": {
+          "factor": 1.0,
+          "offset": 273.15
+        },
+        "degF": {
+          "factor": 0.5555555556,
+          "offset": 255.3722222222
+        }
+      },
+      "aliases": [
+        "oil temp",
+        "oil temperature",
+        "oil_temp",
+        "oil_temp_c",
+        "ot",
+        "oil inlet temperature"
+      ]
+    },
+    "oil_pressure": {
+      "label": "Oil Pressure",
+      "si_unit": "Pa",
+      "units": {
+        "Pa": {
+          "factor": 1.0,
+          "offset": 0.0
+        },
+        "kPa": {
+          "factor": 1000.0,
+          "offset": 0.0
+        },
+        "bar": {
+          "factor": 100000.0,
+          "offset": 0.0
+        },
+        "psi": {
+          "factor": 6894.757293,
+          "offset": 0.0
+        }
+      },
+      "aliases": [
+        "oil press",
+        "oil pressure",
+        "oil_press",
+        "oil_pressure",
+        "op",
+        "oil pressure psi"
+      ]
+    }
+  },
+  "structural_columns": {
+    "engine_id": {
+      "aliases": [
+        "engine_id",
+        "engine",
+        "unit",
+        "unit_number",
+        "unit number",
+        "esn",
+        "tail",
+        "engine no",
+        "id"
+      ]
+    },
+    "cycle": {
+      "aliases": [
+        "cycle",
+        "cycles",
+        "time",
+        "time_in_cycles",
+        "time in cycles",
+        "step",
+        "index",
+        "timestamp_cycle"
+      ]
+    },
+    "rul": {
+      "aliases": [
+        "rul",
+        "remaining_useful_life",
+        "remaining useful life",
+        "remaining_life",
+        "cycles_to_failure",
+        "ttf",
+        "ground_truth_rul"
+      ]
+    }
+  }
+}

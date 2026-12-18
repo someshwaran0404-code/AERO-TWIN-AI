@@ -1,0 +1,1508 @@
+{
+  "subsets": {
+    "FD001": {
+      "subset_id": "FD001",
+      "trained_at": "2026-12-17T20:39:36",
+      "best_model": "rf",
+      "selection_metric": "validation RMSE (rows of held-out engines)",
+      "target_cap": 125,
+      "feature_config": {
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "settings_columns": [
+          "setting_1",
+          "setting_2",
+          "setting_3"
+        ],
+        "window": 5,
+        "delta_lag": 10,
+        "n_features": 59
+      },
+      "split": {
+        "train_engines": 80,
+        "val_engines": 20,
+        "train_rows": 16779,
+        "val_rows": 3852,
+        "validation_fraction": 0.2,
+        "seed": 42
+      },
+      "models": {
+        "rf": {
+          "label": "Random Forest Regressor",
+          "model_path": "rul_FD001_rf.joblib",
+          "val": {
+            "n": 3852,
+            "rmse": 17.657361392413954,
+            "mae": 11.94564157100752,
+            "r2": 0.8217503976967359,
+            "nasa_score": 53200.656760560305,
+            "bias": 2.3343686234212355
+          },
+          "test": {
+            "n": 100,
+            "rmse": 18.413717387586573,
+            "mae": 13.4753467250111,
+            "r2": 0.8036533922249207,
+            "nasa_score": 939.5302034523894,
+            "bias": 2.747402816558445
+          },
+          "test_all_cycles": {
+            "n": 13096,
+            "rmse": 58.99159232061837,
+            "mae": 43.89977270374041,
+            "r2": -0.0004656566497140968,
+            "nasa_score": 608681482.5402578,
+            "bias": -34.55232709092329
+          },
+          "importance": [
+            {
+              "feature": "s4_rmean5",
+              "importance": 0.3786650535908083,
+              "share_pct": 37.86650535908082
+            },
+            {
+              "feature": "s11_rmean5",
+              "importance": 0.2180118749817775,
+              "share_pct": 21.801187498177743
+            },
+            {
+              "feature": "s15_rmean5",
+              "importance": 0.08847483266958224,
+              "share_pct": 8.847483266958223
+            },
+            {
+              "feature": "s9_rmean5",
+              "importance": 0.06558605286575518,
+              "share_pct": 6.558605286575517
+            },
+            {
+              "feature": "s14_rmean5",
+              "importance": 0.02303153402785904,
+              "share_pct": 2.3031534027859037
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.021207462648477636,
+              "share_pct": 2.1207462648477633
+            },
+            {
+              "feature": "s12_rmean5",
+              "importance": 0.020889005708743764,
+              "share_pct": 2.088900570874376
+            },
+            {
+              "feature": "s20_rmean5",
+              "importance": 0.017936063605742417,
+              "share_pct": 1.7936063605742414
+            },
+            {
+              "feature": "s21_rmean5",
+              "importance": 0.01784309027771974,
+              "share_pct": 1.7843090277719735
+            },
+            {
+              "feature": "s7_rmean5",
+              "importance": 0.009501044376879314,
+              "share_pct": 0.9501044376879313
+            },
+            {
+              "feature": "s2_rmean5",
+              "importance": 0.008006831983853336,
+              "share_pct": 0.8006831983853334
+            },
+            {
+              "feature": "s14_raw",
+              "importance": 0.007744237653624215,
+              "share_pct": 0.7744237653624213
+            },
+            {
+              "feature": "s3_rmean5",
+              "importance": 0.006280300136192245,
+              "share_pct": 0.6280300136192243
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.005248999789459185,
+              "share_pct": 0.5248999789459184
+            },
+            {
+              "feature": "s14_rstd5",
+              "importance": 0.004231346528907551,
+              "share_pct": 0.423134652890755
+            }
+          ],
+          "train_seconds": 38.48
+        },
+        "xgb": {
+          "label": "XGBoost Regressor",
+          "model_path": "rul_FD001_xgb.joblib",
+          "val": {
+            "n": 3852,
+            "rmse": 17.996804129341914,
+            "mae": 12.143767025343,
+            "r2": 0.81483123162075,
+            "nasa_score": 56935.96732033127,
+            "bias": 2.217978613350544
+          },
+          "test": {
+            "n": 100,
+            "rmse": 18.608986193889667,
+            "mae": 13.410103509426117,
+            "r2": 0.7994669851363553,
+            "nasa_score": 799.1066016898751,
+            "bias": 2.4801737236976624
+          },
+          "test_all_cycles": {
+            "n": 13096,
+            "rmse": 58.728142282687,
+            "mae": 43.659941697619495,
+            "r2": 0.00845033158869235,
+            "nasa_score": 627416090.1864121,
+            "bias": -34.26872407321385
+          },
+          "importance": [
+            {
+              "feature": "s4_rmean5",
+              "importance": 0.41451147198677063,
+              "share_pct": 41.45114538427085
+            },
+            {
+              "feature": "s11_rmean5",
+              "importance": 0.17519383132457733,
+              "share_pct": 17.51938236559651
+            },
+            {
+              "feature": "s15_rmean5",
+              "importance": 0.06936976313591003,
+              "share_pct": 6.936976009944573
+            },
+            {
+              "feature": "s9_rmean5",
+              "importance": 0.04801265522837639,
+              "share_pct": 4.801265312675881
+            },
+            {
+              "feature": "s14_rmean5",
+              "importance": 0.023287128657102585,
+              "share_pct": 2.3287127637774683
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.016756504774093628,
+              "share_pct": 1.6756504040625235
+            },
+            {
+              "feature": "s3_rmean5",
+              "importance": 0.01662428304553032,
+              "share_pct": 1.6624282317849557
+            },
+            {
+              "feature": "s21_rmean5",
+              "importance": 0.01466506440192461,
+              "share_pct": 1.4665063760003079
+            },
+            {
+              "feature": "s20_rmean5",
+              "importance": 0.014179008081555367,
+              "share_pct": 1.417900746090957
+            },
+            {
+              "feature": "s2_rmean5",
+              "importance": 0.013471417129039764,
+              "share_pct": 1.3471416539366752
+            },
+            {
+              "feature": "s17_rmean5",
+              "importance": 0.00947350449860096,
+              "share_pct": 0.9473504083925213
+            },
+            {
+              "feature": "s7_rmean5",
+              "importance": 0.009013069793581963,
+              "share_pct": 0.9013069399060438
+            },
+            {
+              "feature": "s12_rmean5",
+              "importance": 0.008895136415958405,
+              "share_pct": 0.8895136026599079
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.00888301432132721,
+              "share_pct": 0.8883013932498494
+            },
+            {
+              "feature": "s8_rmean5",
+              "importance": 0.006414466537535191,
+              "share_pct": 0.6414466256760141
+            }
+          ],
+          "train_seconds": 8.95
+        }
+      },
+      "anomaly": {
+        "model_path": "anomaly_FD001.joblib",
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "metadata": {
+          "sensor_columns": [
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s9",
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s17",
+            "s20",
+            "s21"
+          ],
+          "n_estimators": 200,
+          "healthy_rul_min": 100.0,
+          "threshold_quantile": 0.98,
+          "threshold_raw": 0.5263829398832763,
+          "healthy_raw_median": 0.44347044085396053,
+          "healthy_raw_p95": 0.5072787648155763,
+          "n_healthy_rows": 10631
+        },
+        "evaluation": {
+          "n_rows": 13096,
+          "n_engines": 100,
+          "threshold_raw": 0.5263829398832763,
+          "early_false_positive_rate": 0.01777418703292264,
+          "late_detection_rate": 0.9849397590361446,
+          "engines_flagged_last_30_cycles_fraction": 0.5,
+          "mean_lead_cycles_when_detected": 52.388888888888886,
+          "engines_detected_within_last_60_cycles": 36,
+          "early_rows": 9902,
+          "late_rows": 332
+        }
+      },
+      "health": {
+        "rul_model": "rf",
+        "evaluation": {
+          "n": 100,
+          "accuracy": 0.88,
+          "macro_f1": 0.8442205942205944,
+          "confusion_matrix": {
+            "NORMAL": {
+              "NORMAL": 59,
+              "WARNING": 2,
+              "CRITICAL": 0
+            },
+            "WARNING": {
+              "NORMAL": 6,
+              "WARNING": 18,
+              "CRITICAL": 2
+            },
+            "CRITICAL": {
+              "NORMAL": 0,
+              "WARNING": 2,
+              "CRITICAL": 11
+            }
+          },
+          "per_class": {
+            "NORMAL": {
+              "precision": 0.9076923076923077,
+              "recall": 0.9672131147540983,
+              "f1": 0.9365079365079365,
+              "support": 61
+            },
+            "WARNING": {
+              "precision": 0.8181818181818182,
+              "recall": 0.6923076923076923,
+              "f1": 0.7500000000000001,
+              "support": 26
+            },
+            "CRITICAL": {
+              "precision": 0.8461538461538461,
+              "recall": 0.8461538461538461,
+              "f1": 0.8461538461538461,
+              "support": 13
+            }
+          },
+          "predicted_distribution": {
+            "NORMAL": 65,
+            "WARNING": 22,
+            "CRITICAL": 13
+          },
+          "true_distribution": {
+            "NORMAL": 61,
+            "WARNING": 26,
+            "CRITICAL": 13
+          },
+          "rules": {
+            "rul_warning_below": 20.0,
+            "rul_normal_min": 60.0,
+            "anomaly_warning_score": 1.2,
+            "anomaly_critical_score": 1.6
+          }
+        }
+      },
+      "train_seconds_total": 49.0
+    },
+    "FD002": {
+      "subset_id": "FD002",
+      "trained_at": "2026-12-17T20:42:28",
+      "best_model": "xgb",
+      "selection_metric": "validation RMSE (rows of held-out engines)",
+      "target_cap": 125,
+      "feature_config": {
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "settings_columns": [
+          "setting_1",
+          "setting_2",
+          "setting_3"
+        ],
+        "window": 5,
+        "delta_lag": 10,
+        "n_features": 59
+      },
+      "split": {
+        "train_engines": 208,
+        "val_engines": 52,
+        "train_rows": 43083,
+        "val_rows": 10676,
+        "validation_fraction": 0.2,
+        "seed": 42
+      },
+      "models": {
+        "rf": {
+          "label": "Random Forest Regressor",
+          "model_path": "rul_FD002_rf.joblib",
+          "val": {
+            "n": 10676,
+            "rmse": 19.22389305038367,
+            "mae": 14.327481813063821,
+            "r2": 0.7873589662585875,
+            "nasa_score": 146626.00598933434,
+            "bias": 2.317163432781714
+          },
+          "test": {
+            "n": 259,
+            "rmse": 29.649963102390718,
+            "mae": 20.736725741841813,
+            "r2": 0.6960331703576317,
+            "nasa_score": 13285.125421635952,
+            "bias": -6.41310754777719
+          },
+          "test_all_cycles": {
+            "n": 33991,
+            "rmse": 66.8111603753321,
+            "mae": 50.60987016700488,
+            "r2": -0.09410222525097112,
+            "nasa_score": 8919332966.47217,
+            "bias": -42.608548976272616
+          },
+          "importance": [
+            {
+              "feature": "s13_raw",
+              "importance": 0.19851289796860097,
+              "share_pct": 19.85128979686009
+            },
+            {
+              "feature": "s11_raw",
+              "importance": 0.17663778010062253,
+              "share_pct": 17.663778010062252
+            },
+            {
+              "feature": "s15_raw",
+              "importance": 0.16328555037351053,
+              "share_pct": 16.32855503735105
+            },
+            {
+              "feature": "s4_raw",
+              "importance": 0.12238938869866373,
+              "share_pct": 12.23893886986637
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.03245747611957415,
+              "share_pct": 3.2457476119574142
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.030222867076345725,
+              "share_pct": 3.0222867076345716
+            },
+            {
+              "feature": "s12_raw",
+              "importance": 0.026981175324561582,
+              "share_pct": 2.6981175324561577
+            },
+            {
+              "feature": "s14_raw",
+              "importance": 0.02664851747122744,
+              "share_pct": 2.6648517471227433
+            },
+            {
+              "feature": "s2_raw",
+              "importance": 0.023486994382619107,
+              "share_pct": 2.34869943826191
+            },
+            {
+              "feature": "s7_raw",
+              "importance": 0.01799810457603388,
+              "share_pct": 1.7998104576033878
+            },
+            {
+              "feature": "s8_raw",
+              "importance": 0.017446364169745283,
+              "share_pct": 1.7446364169745279
+            },
+            {
+              "feature": "s3_raw",
+              "importance": 0.014924435655175407,
+              "share_pct": 1.4924435655175403
+            },
+            {
+              "feature": "s17_raw",
+              "importance": 0.013538132742116802,
+              "share_pct": 1.3538132742116797
+            },
+            {
+              "feature": "s21_raw",
+              "importance": 0.010143562060278923,
+              "share_pct": 1.0143562060278921
+            },
+            {
+              "feature": "s20_raw",
+              "importance": 0.008820472782431504,
+              "share_pct": 0.8820472782431502
+            }
+          ],
+          "train_seconds": 157.21
+        },
+        "xgb": {
+          "label": "XGBoost Regressor",
+          "model_path": "rul_FD002_xgb.joblib",
+          "val": {
+            "n": 10676,
+            "rmse": 18.991536062220547,
+            "mae": 13.851366332477065,
+            "r2": 0.7924682364580543,
+            "nasa_score": 141617.62106061165,
+            "bias": 2.3783120103557263
+          },
+          "test": {
+            "n": 259,
+            "rmse": 29.17599659031408,
+            "mae": 20.424321517060623,
+            "r2": 0.7056735593514513,
+            "nasa_score": 12188.22471012054,
+            "bias": -6.859158983561984
+          },
+          "test_all_cycles": {
+            "n": 33991,
+            "rmse": 66.03200765106426,
+            "mae": 50.006951522054365,
+            "r2": -0.06873215384420384,
+            "nasa_score": 7846850803.147146,
+            "bias": -41.99930117917778
+          },
+          "importance": [
+            {
+              "feature": "s13_raw",
+              "importance": 0.1888469159603119,
+              "share_pct": 18.88469348231645
+            },
+            {
+              "feature": "s11_raw",
+              "importance": 0.1340067833662033,
+              "share_pct": 13.400679675138457
+            },
+            {
+              "feature": "s15_raw",
+              "importance": 0.12024466693401337,
+              "share_pct": 12.02446789445745
+            },
+            {
+              "feature": "s4_raw",
+              "importance": 0.10490255802869797,
+              "share_pct": 10.490256850682243
+            },
+            {
+              "feature": "s14_raw",
+              "importance": 0.03074607253074646,
+              "share_pct": 3.0746075601798117
+            },
+            {
+              "feature": "s12_raw",
+              "importance": 0.029939956963062286,
+              "share_pct": 2.993995995359561
+            },
+            {
+              "feature": "s13_delta10",
+              "importance": 0.027608700096607208,
+              "share_pct": 2.760870285428444
+            },
+            {
+              "feature": "s7_raw",
+              "importance": 0.02421688474714756,
+              "share_pct": 2.42168871660355
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.024163762107491493,
+              "share_pct": 2.416376452107331
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.024100830778479576,
+              "share_pct": 2.410083318577554
+            },
+            {
+              "feature": "s2_raw",
+              "importance": 0.02346566878259182,
+              "share_pct": 2.3465671126445034
+            },
+            {
+              "feature": "s17_raw",
+              "importance": 0.021624648943543434,
+              "share_pct": 2.162465110350757
+            },
+            {
+              "feature": "s8_raw",
+              "importance": 0.019371092319488525,
+              "share_pct": 1.937109425435761
+            },
+            {
+              "feature": "s3_raw",
+              "importance": 0.013600705191493034,
+              "share_pct": 1.3600706549990715
+            },
+            {
+              "feature": "s13_rstd5",
+              "importance": 0.012303287163376808,
+              "share_pct": 1.2303288392282725
+            }
+          ],
+          "train_seconds": 11.27
+        }
+      },
+      "anomaly": {
+        "model_path": "anomaly_FD002.joblib",
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "metadata": {
+          "sensor_columns": [
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s9",
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s17",
+            "s20",
+            "s21"
+          ],
+          "n_estimators": 200,
+          "healthy_rul_min": 100.0,
+          "threshold_quantile": 0.98,
+          "threshold_raw": 0.5761905279923244,
+          "healthy_raw_median": 0.4942582080595999,
+          "healthy_raw_p95": 0.5624938470003659,
+          "n_healthy_rows": 27759
+        },
+        "evaluation": {
+          "n_rows": 33991,
+          "n_engines": 259,
+          "threshold_raw": 0.5761905279923244,
+          "early_false_positive_rate": 0.017885532591414944,
+          "late_detection_rate": 0.5170193192272309,
+          "engines_flagged_last_30_cycles_fraction": 0.5521235521235521,
+          "mean_lead_cycles_when_detected": 53.07446808510638,
+          "engines_detected_within_last_60_cycles": 94,
+          "early_rows": 25160,
+          "late_rows": 1087
+        }
+      },
+      "health": {
+        "rul_model": "xgb",
+        "evaluation": {
+          "n": 259,
+          "accuracy": 0.8803088803088803,
+          "macro_f1": 0.8322286863463333,
+          "confusion_matrix": {
+            "NORMAL": {
+              "NORMAL": 152,
+              "WARNING": 5,
+              "CRITICAL": 0
+            },
+            "WARNING": {
+              "NORMAL": 16,
+              "WARNING": 30,
+              "CRITICAL": 3
+            },
+            "CRITICAL": {
+              "NORMAL": 0,
+              "WARNING": 7,
+              "CRITICAL": 46
+            }
+          },
+          "per_class": {
+            "NORMAL": {
+              "precision": 0.9047619047619048,
+              "recall": 0.9681528662420382,
+              "f1": 0.9353846153846153,
+              "support": 157
+            },
+            "WARNING": {
+              "precision": 0.7142857142857143,
+              "recall": 0.6122448979591837,
+              "f1": 0.6593406593406593,
+              "support": 49
+            },
+            "CRITICAL": {
+              "precision": 0.9387755102040817,
+              "recall": 0.8679245283018868,
+              "f1": 0.9019607843137256,
+              "support": 53
+            }
+          },
+          "predicted_distribution": {
+            "NORMAL": 168,
+            "WARNING": 42,
+            "CRITICAL": 49
+          },
+          "true_distribution": {
+            "NORMAL": 157,
+            "WARNING": 49,
+            "CRITICAL": 53
+          },
+          "rules": {
+            "rul_warning_below": 20.0,
+            "rul_normal_min": 60.0,
+            "anomaly_warning_score": 1.2,
+            "anomaly_critical_score": 1.6
+          }
+        }
+      },
+      "train_seconds_total": 172.3
+    },
+    "FD003": {
+      "subset_id": "FD003",
+      "trained_at": "2026-12-17T20:43:27",
+      "best_model": "rf",
+      "selection_metric": "validation RMSE (rows of held-out engines)",
+      "target_cap": 125,
+      "feature_config": {
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "settings_columns": [
+          "setting_1",
+          "setting_2",
+          "setting_3"
+        ],
+        "window": 5,
+        "delta_lag": 10,
+        "n_features": 59
+      },
+      "split": {
+        "train_engines": 80,
+        "val_engines": 20,
+        "train_rows": 20074,
+        "val_rows": 4646,
+        "validation_fraction": 0.2,
+        "seed": 42
+      },
+      "models": {
+        "rf": {
+          "label": "Random Forest Regressor",
+          "model_path": "rul_FD003_rf.joblib",
+          "val": {
+            "n": 4646,
+            "rmse": 14.956717403852815,
+            "mae": 10.238678798381807,
+            "r2": 0.8674029697290985,
+            "nasa_score": 40830.97588478065,
+            "bias": 3.5962044367976502
+          },
+          "test": {
+            "n": 100,
+            "rmse": 20.1084380740419,
+            "mae": 15.195774046974268,
+            "r2": 0.7640348692262536,
+            "nasa_score": 1440.5622558048199,
+            "bias": 4.894175950348675
+          },
+          "test_all_cycles": {
+            "n": 16596,
+            "rmse": 94.98019152291509,
+            "mae": 66.54001733671822,
+            "r2": -0.2717145704946551,
+            "nasa_score": 41933817014470.7,
+            "bias": -58.708500623420804
+          },
+          "importance": [
+            {
+              "feature": "s11_rmean5",
+              "importance": 0.4259650585350982,
+              "share_pct": 42.59650585350983
+            },
+            {
+              "feature": "s3_rmean5",
+              "importance": 0.1285462952211918,
+              "share_pct": 12.854629522119183
+            },
+            {
+              "feature": "s17_rmean5",
+              "importance": 0.09848641918772315,
+              "share_pct": 9.848641918772318
+            },
+            {
+              "feature": "s9_rmean5",
+              "importance": 0.08894559745233765,
+              "share_pct": 8.894559745233767
+            },
+            {
+              "feature": "s14_rmean5",
+              "importance": 0.029741609161149166,
+              "share_pct": 2.974160916114917
+            },
+            {
+              "feature": "s4_rmean5",
+              "importance": 0.028640867677349198,
+              "share_pct": 2.8640867677349204
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.020869691429720165,
+              "share_pct": 2.0869691429720167
+            },
+            {
+              "feature": "s11_raw",
+              "importance": 0.01898070408789709,
+              "share_pct": 1.8980704087897093
+            },
+            {
+              "feature": "s12_delta10",
+              "importance": 0.012308726250554649,
+              "share_pct": 1.2308726250554654
+            },
+            {
+              "feature": "s15_rmean5",
+              "importance": 0.009310466462604397,
+              "share_pct": 0.9310466462604399
+            },
+            {
+              "feature": "s14_raw",
+              "importance": 0.00901613513747865,
+              "share_pct": 0.9016135137478651
+            },
+            {
+              "feature": "s8_rmean5",
+              "importance": 0.008507434624449098,
+              "share_pct": 0.85074346244491
+            },
+            {
+              "feature": "s12_rmean5",
+              "importance": 0.008323852635997562,
+              "share_pct": 0.8323852635997563
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.007907247410352548,
+              "share_pct": 0.7907247410352549
+            },
+            {
+              "feature": "s7_rmean5",
+              "importance": 0.007768698187112951,
+              "share_pct": 0.7768698187112952
+            }
+          ],
+          "train_seconds": 49.62
+        },
+        "xgb": {
+          "label": "XGBoost Regressor",
+          "model_path": "rul_FD003_xgb.joblib",
+          "val": {
+            "n": 4646,
+            "rmse": 14.970888638076474,
+            "mae": 9.915243091303061,
+            "r2": 0.8671515838517183,
+            "nasa_score": 42069.23570212643,
+            "bias": 3.7342104358350827
+          },
+          "test": {
+            "n": 100,
+            "rmse": 21.015765153319702,
+            "mae": 15.856253175735473,
+            "r2": 0.7422601519869737,
+            "nasa_score": 1861.2893811132276,
+            "bias": 4.370330839157105
+          },
+          "test_all_cycles": {
+            "n": 16596,
+            "rmse": 94.68735740809477,
+            "mae": 66.30774076659009,
+            "r2": -0.26388499407765553,
+            "nasa_score": 37792135325192.01,
+            "bias": -58.47394880176194
+          },
+          "importance": [
+            {
+              "feature": "s11_rmean5",
+              "importance": 0.38919392228126526,
+              "share_pct": 38.91939074201973
+            },
+            {
+              "feature": "s17_rmean5",
+              "importance": 0.14104348421096802,
+              "share_pct": 14.1043478825332
+            },
+            {
+              "feature": "s3_rmean5",
+              "importance": 0.08332977443933487,
+              "share_pct": 8.332977125745208
+            },
+            {
+              "feature": "s9_rmean5",
+              "importance": 0.06774617731571198,
+              "share_pct": 6.774617472887676
+            },
+            {
+              "feature": "s4_rmean5",
+              "importance": 0.06386091560125351,
+              "share_pct": 6.386091316277399
+            },
+            {
+              "feature": "s14_rmean5",
+              "importance": 0.02953563816845417,
+              "share_pct": 2.9535637040658744
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.02275228500366211,
+              "share_pct": 2.2752284134883762
+            },
+            {
+              "feature": "s12_delta10",
+              "importance": 0.012617948465049267,
+              "share_pct": 1.2617947983242694
+            },
+            {
+              "feature": "s12_rmean5",
+              "importance": 0.0110096987336874,
+              "share_pct": 1.1009698313290597
+            },
+            {
+              "feature": "s15_rmean5",
+              "importance": 0.010759896598756313,
+              "share_pct": 1.075989618789801
+            },
+            {
+              "feature": "s11_raw",
+              "importance": 0.009392902255058289,
+              "share_pct": 0.9392901896397604
+            },
+            {
+              "feature": "s7_rmean5",
+              "importance": 0.00856044702231884,
+              "share_pct": 0.8560446695444812
+            },
+            {
+              "feature": "s7_delta10",
+              "importance": 0.007766911294311285,
+              "share_pct": 0.7766910997737804
+            },
+            {
+              "feature": "s2_rmean5",
+              "importance": 0.007340037729591131,
+              "share_pct": 0.7340037449317486
+            },
+            {
+              "feature": "s21_rmean5",
+              "importance": 0.007269974332302809,
+              "share_pct": 0.726997405470448
+            }
+          ],
+          "train_seconds": 6.78
+        }
+      },
+      "anomaly": {
+        "model_path": "anomaly_FD003.joblib",
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "metadata": {
+          "sensor_columns": [
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s9",
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s17",
+            "s20",
+            "s21"
+          ],
+          "n_estimators": 200,
+          "healthy_rul_min": 100.0,
+          "threshold_quantile": 0.98,
+          "threshold_raw": 0.5962462292721156,
+          "healthy_raw_median": 0.4280420338891889,
+          "healthy_raw_p95": 0.5563471653787986,
+          "n_healthy_rows": 14720
+        },
+        "evaluation": {
+          "n_rows": 16596,
+          "n_engines": 100,
+          "threshold_raw": 0.5962462292721156,
+          "early_false_positive_rate": 0.02129580856347355,
+          "late_detection_rate": 0.9312714776632303,
+          "engines_flagged_last_30_cycles_fraction": 0.39,
+          "mean_lead_cycles_when_detected": 50.3125,
+          "engines_detected_within_last_60_cycles": 32,
+          "early_rows": 13289,
+          "late_rows": 291
+        }
+      },
+      "health": {
+        "rul_model": "rf",
+        "evaluation": {
+          "n": 100,
+          "accuracy": 0.84,
+          "macro_f1": 0.8203827573392791,
+          "confusion_matrix": {
+            "NORMAL": {
+              "NORMAL": 58,
+              "WARNING": 1,
+              "CRITICAL": 0
+            },
+            "WARNING": {
+              "NORMAL": 13,
+              "WARNING": 15,
+              "CRITICAL": 0
+            },
+            "CRITICAL": {
+              "NORMAL": 0,
+              "WARNING": 2,
+              "CRITICAL": 11
+            }
+          },
+          "per_class": {
+            "NORMAL": {
+              "precision": 0.8169014084507042,
+              "recall": 0.9830508474576272,
+              "f1": 0.8923076923076924,
+              "support": 59
+            },
+            "WARNING": {
+              "precision": 0.8333333333333334,
+              "recall": 0.5357142857142857,
+              "f1": 0.6521739130434783,
+              "support": 28
+            },
+            "CRITICAL": {
+              "precision": 1.0,
+              "recall": 0.8461538461538461,
+              "f1": 0.9166666666666666,
+              "support": 13
+            }
+          },
+          "predicted_distribution": {
+            "NORMAL": 71,
+            "WARNING": 18,
+            "CRITICAL": 11
+          },
+          "true_distribution": {
+            "NORMAL": 59,
+            "WARNING": 28,
+            "CRITICAL": 13
+          },
+          "rules": {
+            "rul_warning_below": 20.0,
+            "rul_normal_min": 60.0,
+            "anomaly_warning_score": 1.2,
+            "anomaly_critical_score": 1.6
+          }
+        }
+      },
+      "train_seconds_total": 58.5
+    },
+    "FD004": {
+      "subset_id": "FD004",
+      "trained_at": "2026-12-17T20:47:24",
+      "best_model": "xgb",
+      "selection_metric": "validation RMSE (rows of held-out engines)",
+      "target_cap": 125,
+      "feature_config": {
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "settings_columns": [
+          "setting_1",
+          "setting_2",
+          "setting_3"
+        ],
+        "window": 5,
+        "delta_lag": 10,
+        "n_features": 59
+      },
+      "split": {
+        "train_engines": 199,
+        "val_engines": 50,
+        "train_rows": 48731,
+        "val_rows": 12518,
+        "validation_fraction": 0.2,
+        "seed": 42
+      },
+      "models": {
+        "rf": {
+          "label": "Random Forest Regressor",
+          "model_path": "rul_FD004_rf.joblib",
+          "val": {
+            "n": 12518,
+            "rmse": 19.319916728958642,
+            "mae": 13.21829004409253,
+            "r2": 0.7727233223279951,
+            "nasa_score": 367127.6125491588,
+            "bias": 0.19423319103856754
+          },
+          "test": {
+            "n": 248,
+            "rmse": 30.81057259057583,
+            "mae": 23.163993138544004,
+            "r2": 0.6806790484372738,
+            "nasa_score": 9057.607606149413,
+            "bias": -6.064130104269085
+          },
+          "test_all_cycles": {
+            "n": 41214,
+            "rmse": 109.80860025787348,
+            "mae": 80.45969374722473,
+            "r2": -0.4194309942890977,
+            "nasa_score": 3730137506850405.0,
+            "bias": -72.45529792206533
+          },
+          "importance": [
+            {
+              "feature": "s13_raw",
+              "importance": 0.31935144566424944,
+              "share_pct": 31.93514456642495
+            },
+            {
+              "feature": "s11_raw",
+              "importance": 0.12184332777215164,
+              "share_pct": 12.184332777215166
+            },
+            {
+              "feature": "s15_raw",
+              "importance": 0.12007965201832174,
+              "share_pct": 12.007965201832176
+            },
+            {
+              "feature": "s4_raw",
+              "importance": 0.06786258971608519,
+              "share_pct": 6.786258971608521
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.06156066649530816,
+              "share_pct": 6.156066649530818
+            },
+            {
+              "feature": "s14_raw",
+              "importance": 0.048350028951909346,
+              "share_pct": 4.835002895190936
+            },
+            {
+              "feature": "s12_raw",
+              "importance": 0.028984003659769948,
+              "share_pct": 2.8984003659769955
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.026234070806673376,
+              "share_pct": 2.6234070806673384
+            },
+            {
+              "feature": "s8_raw",
+              "importance": 0.025592529130993226,
+              "share_pct": 2.559252913099323
+            },
+            {
+              "feature": "s7_raw",
+              "importance": 0.018653959363931955,
+              "share_pct": 1.8653959363931958
+            },
+            {
+              "feature": "s2_raw",
+              "importance": 0.01742445351889288,
+              "share_pct": 1.7424453518892884
+            },
+            {
+              "feature": "s3_raw",
+              "importance": 0.01176870457669159,
+              "share_pct": 1.1768704576691593
+            },
+            {
+              "feature": "s13_delta10",
+              "importance": 0.009726161620079169,
+              "share_pct": 0.9726161620079171
+            },
+            {
+              "feature": "s21_raw",
+              "importance": 0.00873036247781662,
+              "share_pct": 0.8730362477816621
+            },
+            {
+              "feature": "s20_raw",
+              "importance": 0.007369801706373047,
+              "share_pct": 0.7369801706373049
+            }
+          ],
+          "train_seconds": 216.02
+        },
+        "xgb": {
+          "label": "XGBoost Regressor",
+          "model_path": "rul_FD004_xgb.joblib",
+          "val": {
+            "n": 12518,
+            "rmse": 19.26230609135072,
+            "mae": 12.924340412773002,
+            "r2": 0.7740767476524283,
+            "nasa_score": 374996.85649277514,
+            "bias": 0.4300436304555112
+          },
+          "test": {
+            "n": 248,
+            "rmse": 30.98404766200872,
+            "mae": 23.299554495080823,
+            "r2": 0.6770731323289036,
+            "nasa_score": 9280.145282581498,
+            "bias": -6.543106787627743
+          },
+          "test_all_cycles": {
+            "n": 41214,
+            "rmse": 109.4790287193335,
+            "mae": 80.14238622873485,
+            "r2": -0.41092342677575266,
+            "nasa_score": 3738289011036959.5,
+            "bias": -72.02893718661828
+          },
+          "importance": [
+            {
+              "feature": "s13_raw",
+              "importance": 0.27500444650650024,
+              "share_pct": 27.500443145957743
+            },
+            {
+              "feature": "s11_raw",
+              "importance": 0.11546678841114044,
+              "share_pct": 11.546678209335221
+            },
+            {
+              "feature": "s15_raw",
+              "importance": 0.07655633240938187,
+              "share_pct": 7.6556328220586956
+            },
+            {
+              "feature": "s4_raw",
+              "importance": 0.06600435078144073,
+              "share_pct": 6.600434716999959
+            },
+            {
+              "feature": "s13_rmean5",
+              "importance": 0.03965398669242859,
+              "share_pct": 3.9653984522752843
+            },
+            {
+              "feature": "s14_raw",
+              "importance": 0.03617935627698898,
+              "share_pct": 3.617935429742833
+            },
+            {
+              "feature": "s12_raw",
+              "importance": 0.035211242735385895,
+              "share_pct": 3.5211240808795763
+            },
+            {
+              "feature": "s7_raw",
+              "importance": 0.030388861894607544,
+              "share_pct": 3.038886023187494
+            },
+            {
+              "feature": "s8_raw",
+              "importance": 0.02758522517979145,
+              "share_pct": 2.7585223670460386
+            },
+            {
+              "feature": "s21_raw",
+              "importance": 0.026962215080857277,
+              "share_pct": 2.696221360561433
+            },
+            {
+              "feature": "s9_raw",
+              "importance": 0.02309686504304409,
+              "share_pct": 2.309686377929454
+            },
+            {
+              "feature": "s13_delta10",
+              "importance": 0.02137543447315693,
+              "share_pct": 2.137543330359579
+            },
+            {
+              "feature": "s2_raw",
+              "importance": 0.019111143425107002,
+              "share_pct": 1.9111142379437
+            },
+            {
+              "feature": "s20_raw",
+              "importance": 0.013718611560761929,
+              "share_pct": 1.3718610810145377
+            },
+            {
+              "feature": "s17_raw",
+              "importance": 0.012546863406896591,
+              "share_pct": 1.254686272039247
+            }
+          ],
+          "train_seconds": 15.95
+        }
+      },
+      "anomaly": {
+        "model_path": "anomaly_FD004.joblib",
+        "sensor_columns": [
+          "s2",
+          "s3",
+          "s4",
+          "s7",
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s17",
+          "s20",
+          "s21"
+        ],
+        "metadata": {
+          "sensor_columns": [
+            "s2",
+            "s3",
+            "s4",
+            "s7",
+            "s8",
+            "s9",
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s17",
+            "s20",
+            "s21"
+          ],
+          "n_estimators": 200,
+          "healthy_rul_min": 100.0,
+          "threshold_quantile": 0.98,
+          "threshold_raw": 0.58842447192274,
+          "healthy_raw_median": 0.4888106135926688,
+          "healthy_raw_p95": 0.5673992770361261,
+          "n_healthy_rows": 36349
+        },
+        "evaluation": {
+          "n_rows": 41214,
+          "n_engines": 248,
+          "threshold_raw": 0.58842447192274,
+          "early_false_positive_rate": 0.020188746864173934,
+          "late_detection_rate": 0.41203703703703703,
+          "engines_flagged_last_30_cycles_fraction": 0.4596774193548387,
+          "mean_lead_cycles_when_detected": 49.75308641975309,
+          "engines_detected_within_last_60_cycles": 81,
+          "early_rows": 33484,
+          "late_rows": 864
+        }
+      },
+      "health": {
+        "rul_model": "xgb",
+        "evaluation": {
+          "n": 248,
+          "accuracy": 0.8346774193548387,
+          "macro_f1": 0.7604969539681795,
+          "confusion_matrix": {
+            "NORMAL": {
+              "NORMAL": 150,
+              "WARNING": 8,
+              "CRITICAL": 0
+            },
+            "WARNING": {
+              "NORMAL": 16,
+              "WARNING": 31,
+              "CRITICAL": 3
+            },
+            "CRITICAL": {
+              "NORMAL": 0,
+              "WARNING": 14,
+              "CRITICAL": 26
+            }
+          },
+          "per_class": {
+            "NORMAL": {
+              "precision": 0.9036144578313253,
+              "recall": 0.9493670886075949,
+              "f1": 0.9259259259259259,
+              "support": 158
+            },
+            "WARNING": {
+              "precision": 0.5849056603773585,
+              "recall": 0.62,
+              "f1": 0.6019417475728155,
+              "support": 50
+            },
+            "CRITICAL": {
+              "precision": 0.896551724137931,
+              "recall": 0.65,
+              "f1": 0.7536231884057972,
+              "support": 40
+            }
+          },
+          "predicted_distribution": {
+            "NORMAL": 166,
+            "WARNING": 53,
+            "CRITICAL": 29
+          },
+          "true_distribution": {
+            "NORMAL": 158,
+            "WARNING": 50,
+            "CRITICAL": 40
+          },
+          "rules": {
+            "rul_warning_below": 20.0,
+            "rul_normal_min": 60.0,
+            "anomaly_warning_score": 1.2,
+            "anomaly_critical_score": 1.6
+          }
+        }
+      },
+      "train_seconds_total": 237.4
+    }
+  },
+  "updated_at": "2026-12-17T20:47:24",
+  "protocol": {
+    "validation": "engine-level 80/20 split, seed 42; rows of held-out engines only",
+    "test": "official NASA test set, last recorded cycle per engine, official RUL file ground truth",
+    "rul_target_cap": 125,
+    "health_thresholds": {
+      "rul_normal_min": 60.0,
+      "rul_warning_min": 20.0,
+      "anomaly_warning_score": 1.2,
+      "anomaly_critical_score": 1.6
+    }
+  }
+}

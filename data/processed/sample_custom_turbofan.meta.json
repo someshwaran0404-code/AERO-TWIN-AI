@@ -1,0 +1,415 @@
+{
+  "name": "sample_custom_turbofan",
+  "kind": "Custom upload",
+  "channels": [
+    {
+      "column": "temperature",
+      "key": "temperature",
+      "label": "Gas / Exhaust Temperature",
+      "unit": "K",
+      "description": "Uploaded as 'EGT_C' in 'degC', converted to K",
+      "symbol": null
+    },
+    {
+      "column": "pressure",
+      "key": "pressure",
+      "label": "Gas / Oil Pressure",
+      "unit": "Pa",
+      "description": "Uploaded as 'P3_kPa' in 'kPa', converted to Pa",
+      "symbol": null
+    },
+    {
+      "column": "fuel_flow",
+      "key": "fuel_flow",
+      "label": "Fuel Flow",
+      "unit": "kg/s",
+      "description": "Uploaded as 'FuelFlow_kgh' in 'kg/h', converted to kg/s",
+      "symbol": null
+    },
+    {
+      "column": "thrust",
+      "key": "thrust",
+      "label": "Net Thrust",
+      "unit": "N",
+      "description": "Uploaded as 'Thrust_kN' in 'kN', converted to N",
+      "symbol": null
+    },
+    {
+      "column": "vibration",
+      "key": "vibration",
+      "label": "Vibration (RMS)",
+      "unit": "mm/s",
+      "description": "Uploaded as 'Vib_mms' in 'mm/s', converted to mm/s",
+      "symbol": null
+    },
+    {
+      "column": "engine_speed",
+      "key": "engine_speed",
+      "label": "Engine Speed (N1)",
+      "unit": "%",
+      "description": "Uploaded as 'N1_pct' in '%', converted to %",
+      "symbol": null
+    },
+    {
+      "column": "altitude",
+      "key": "altitude",
+      "label": "Altitude",
+      "unit": "m",
+      "description": "Uploaded as 'Alt_ft' in 'ft', converted to m",
+      "symbol": null
+    },
+    {
+      "column": "mach",
+      "key": "mach",
+      "label": "Mach Number",
+      "unit": "-",
+      "description": "Uploaded as 'Mach' in '-', converted to -",
+      "symbol": null
+    },
+    {
+      "column": "oil_temperature",
+      "key": "oil_temperature",
+      "label": "Oil Temperature",
+      "unit": "K",
+      "description": "Uploaded as 'OilTemp_C' in 'degC', converted to K",
+      "symbol": null
+    },
+    {
+      "column": "oil_pressure",
+      "key": "oil_pressure",
+      "label": "Oil Pressure",
+      "unit": "Pa",
+      "description": "Uploaded as 'OilPress_bar' in 'bar', converted to Pa",
+      "symbol": null
+    }
+  ],
+  "engine_column": "engine_id",
+  "cycle_column": "cycle",
+  "rul_column": null,
+  "rul_is_ground_truth": false,
+  "source_path": "C:\\AERO_TWIN_AI\\data\\sample\\sample_custom_turbofan.csv",
+  "meta": {
+    "file_name": "sample_custom_turbofan.csv",
+    "file_size_bytes": 36330,
+    "encoding": "utf-8-sig",
+    "parser": "delimited text (sniffed ',')",
+    "n_rows": 540,
+    "n_columns": 12,
+    "units_note": "Custom parameters are converted to canonical SI units.",
+    "original_columns": [
+      "Engine",
+      "Cycle",
+      "EGT_C",
+      "P3_kPa",
+      "N1_pct",
+      "FuelFlow_kgh",
+      "Thrust_kN",
+      "Vib_mms",
+      "Alt_ft",
+      "Mach",
+      "OilTemp_C",
+      "OilPress_bar"
+    ],
+    "cycle_generated": false,
+    "rows_after_normalisation": 540,
+    "units_selected": {
+      "temperature": "degC",
+      "pressure": "kPa",
+      "fuel_flow": "kg/h",
+      "thrust": "kN",
+      "vibration": "mm/s",
+      "engine_speed": "%",
+      "altitude": "ft",
+      "mach": "-",
+      "oil_temperature": "degC",
+      "oil_pressure": "bar"
+    },
+    "columns_selected": {
+      "temperature": "EGT_C",
+      "pressure": "P3_kPa",
+      "fuel_flow": "FuelFlow_kgh",
+      "thrust": "Thrust_kN",
+      "vibration": "Vib_mms",
+      "engine_speed": "N1_pct",
+      "altitude": "Alt_ft",
+      "mach": "Mach",
+      "oil_temperature": "OilTemp_C",
+      "oil_pressure": "OilPress_bar"
+    }
+  },
+  "validation": {
+    "dataset_name": "sample_custom_turbofan",
+    "kind": "Custom upload",
+    "status": "PASSED",
+    "passed": true,
+    "n_rows": 540,
+    "n_columns": 12,
+    "n_engines": 3,
+    "missing_cells": 0,
+    "missing_by_column": {},
+    "duplicate_rows": 0,
+    "duplicate_engine_cycle": 0,
+    "non_numeric_by_column": {},
+    "constant_columns": [
+      "N1_pct",
+      "Alt_ft"
+    ],
+    "outlier_counts": {
+      "EGT_C": 32,
+      "P3_kPa": 39
+    },
+    "extreme_outlier_counts": {
+      "EGT_C": 0,
+      "P3_kPa": 8
+    },
+    "range_violations": {},
+    "cycle_monotonic": true,
+    "max_cycle_gap": 0,
+    "statistics": [
+      {
+        "column": "EGT_C",
+        "label": "Gas / Exhaust Temperature",
+        "unit": "degC",
+        "count": 540,
+        "mean": 974.8177777777777,
+        "std": 4.781882422776269,
+        "min": 959.1,
+        "p25": 972.8,
+        "median": 976.4,
+        "p75": 977.9,
+        "max": 988.5,
+        "outliers_iqr": 32,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "P3_kPa",
+        "label": "Gas / Oil Pressure",
+        "unit": "kPa",
+        "count": 540,
+        "mean": 536.9340740740741,
+        "std": 1.4638710448879357,
+        "min": 531.7,
+        "p25": 536.2,
+        "median": 536.9,
+        "p75": 537.6,
+        "max": 543.5,
+        "outliers_iqr": 39,
+        "outliers_extreme": 8
+      },
+      {
+        "column": "FuelFlow_kgh",
+        "label": "Fuel Flow",
+        "unit": "kg/h",
+        "count": 540,
+        "mean": 1081.9568518518518,
+        "std": 19.370702810224927,
+        "min": 1047.4,
+        "p25": 1061.5749999999998,
+        "median": 1082.35,
+        "p75": 1104.2,
+        "max": 1110.6,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "Thrust_kN",
+        "label": "Net Thrust",
+        "unit": "kN",
+        "count": 540,
+        "mean": 12.110044444444442,
+        "std": 0.12188448356772158,
+        "min": 11.834,
+        "p25": 11.97775,
+        "median": 12.175,
+        "p75": 12.20125,
+        "max": 12.266,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "Vib_mms",
+        "label": "Vibration (RMS)",
+        "unit": "mm/s",
+        "count": 540,
+        "mean": 2.4198,
+        "std": 1.0885756505354947,
+        "min": 0.644,
+        "p25": 0.96675,
+        "median": 2.9895,
+        "p75": 3.28625,
+        "max": 3.629,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "N1_pct",
+        "label": "Engine Speed (N1)",
+        "unit": "%",
+        "count": 540,
+        "mean": 88.0,
+        "std": 0.0,
+        "min": 88.0,
+        "p25": 88.0,
+        "median": 88.0,
+        "p75": 88.0,
+        "max": 88.0,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "Alt_ft",
+        "label": "Altitude",
+        "unit": "ft",
+        "count": 540,
+        "mean": 35000.0,
+        "std": 0.0,
+        "min": 35000.0,
+        "p25": 35000.0,
+        "median": 35000.0,
+        "p75": 35000.0,
+        "max": 35000.0,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "Mach",
+        "label": "Mach Number",
+        "unit": "-",
+        "count": 540,
+        "mean": 0.7999999999999999,
+        "std": 1.1112524388700674e-16,
+        "min": 0.8,
+        "p25": 0.8,
+        "median": 0.8,
+        "p75": 0.8,
+        "max": 0.8,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "OilTemp_C",
+        "label": "Oil Temperature",
+        "unit": "degC",
+        "count": 540,
+        "mean": 126.56925925925925,
+        "std": 2.4211612324948533,
+        "min": 122.2,
+        "p25": 123.9,
+        "median": 127.4,
+        "p75": 128.6,
+        "max": 132.8,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "OilPress_bar",
+        "label": "Oil Pressure",
+        "unit": "bar",
+        "count": 540,
+        "mean": 3.264688888888889,
+        "std": 0.028401825613973378,
+        "min": 3.219,
+        "p25": 3.241,
+        "median": 3.254,
+        "p75": 3.299,
+        "max": 3.317,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      },
+      {
+        "column": "__cycle",
+        "label": "Cycle",
+        "unit": "-",
+        "count": 540,
+        "mean": 90.5,
+        "std": 52.00890105065879,
+        "min": 1.0,
+        "p25": 45.75,
+        "median": 90.5,
+        "p75": 135.25,
+        "max": 180.0,
+        "outliers_iqr": 0,
+        "outliers_extreme": 0
+      }
+    ],
+    "issues": [
+      {
+        "level": "INFO",
+        "code": "CONSTANT_COLUMNS",
+        "message": "2 numeric columns are constant: N1_pct, Alt_ft"
+      },
+      {
+        "level": "INFO",
+        "code": "OUTLIERS",
+        "message": "2 numeric columns contain IQR outliers (reported, not removed)"
+      },
+      {
+        "level": "INFO",
+        "code": "OK",
+        "message": "dataset passed structural validation"
+      }
+    ]
+  },
+  "available_parameters": {
+    "temperature": "temperature",
+    "pressure": "pressure",
+    "rpm": null,
+    "fuel_flow": "fuel_flow",
+    "thrust": "thrust",
+    "vibration": "vibration",
+    "engine_speed": "engine_speed",
+    "altitude": "altitude",
+    "mach": "mach",
+    "oil_temperature": "oil_temperature",
+    "oil_pressure": "oil_pressure"
+  },
+  "mapping": {
+    "structural": {
+      "engine_id": "Engine",
+      "cycle": "Cycle"
+    },
+    "parameters": {
+      "temperature": {
+        "column": "EGT_C",
+        "unit": "degC"
+      },
+      "pressure": {
+        "column": "P3_kPa",
+        "unit": "kPa"
+      },
+      "fuel_flow": {
+        "column": "FuelFlow_kgh",
+        "unit": "kg/h"
+      },
+      "thrust": {
+        "column": "Thrust_kN",
+        "unit": "kN"
+      },
+      "vibration": {
+        "column": "Vib_mms",
+        "unit": "mm/s"
+      },
+      "engine_speed": {
+        "column": "N1_pct",
+        "unit": "%"
+      },
+      "altitude": {
+        "column": "Alt_ft",
+        "unit": "ft"
+      },
+      "mach": {
+        "column": "Mach",
+        "unit": "-"
+      },
+      "oil_temperature": {
+        "column": "OilTemp_C",
+        "unit": "degC"
+      },
+      "oil_pressure": {
+        "column": "OilPress_bar",
+        "unit": "bar"
+      }
+    }
+  },
+  "subset_id": null
+}
