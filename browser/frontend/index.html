@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>AERO-BUTTERFLY DT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="importmap"> { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } } </script>
+</head>
+<body>
+    <div id="ipOverlay">Connecting? Type this on your phone: <span id="localIP">Detecting...</span></div>
+    <header>
+        <div class="brand">AERO-BUTTERFLY <span>DT</span></div>
+        <div class="status-bar">
+            <span id="stState" class="pill">LANDED</span>
+            <span id="stClock" class="pill mono">0.0s</span>
+        </div>
+        <div class="controls">
+            <button id="btnStart" class="btn ok">START</button>
+            <button id="btnReset" class="btn">RESET</button>
+            <select id="selMode" class="btn"><option value="SIM">SIMULATION</option><option value="TRAINING">TRAINING</option></select>
+        </div>
+    </header>
+    <main>
+        <div id="viewport">
+            <div id="mobileSticks">
+                <div id="zoneL" class="zone"><div id="knobL" class="knob"></div></div>
+                <div id="zoneR" class="zone"><div id="knobR" class="knob"></div></div>
+            </div>
+        </div>
+        <aside>
+            <div class="panel">
+                <canvas id="attitude" width="240" height="120"></canvas>
+                <div class="grid">
+                    <canvas id="gAirspeed" width="110" height="70"></canvas>
+                    <canvas id="gAltitude" width="110" height="70"></canvas>
+                    <canvas id="gFlap" width="110" height="70"></canvas>
+                    <canvas id="gWind" width="110" height="70"></canvas>
+                </div>
+                <div class="sticks-preview">
+                    <canvas id="stickL" width="80" height="80"></canvas>
+                    <canvas id="stickR" width="80" height="80"></canvas>
+                </div>
+                <div id="connMsg">Waiting for input...</div>
+            </div>
+        </aside>
+    </main>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

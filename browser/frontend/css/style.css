@@ -1,0 +1,39 @@
+﻿:root{ --bg:#09101a; --panel:#0e1724; --line:#1b2d42; --txt:#d8e6f5; --dim:#7e92a6; --ok:#51d88a; --bad:#ff5555; --acc:#39c5ff; }
+*{ box-sizing:border-box; margin:0; padding:0; user-select:none; }
+body{ background:var(--bg); color:var(--txt); font-family:system-ui,sans-serif; overflow:hidden; touch-action:none; }
+.mono{ font-family:Consolas,monospace; }
+.small{ font-size:11px; }
+.dim{ color:var(--dim); }
+header{ display:flex; align-items:center; gap:8px; padding:6px 10px; background:var(--panel); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.brand{ font-weight:700; font-size:14px; }
+.brand span{ color:var(--acc); }
+.status-row{ display:flex; gap:4px; flex-wrap:wrap; }
+.pill{ font-size:10px; font-family:Consolas,monospace; padding:2px 6px; border-radius:8px; background:#142338; border:1px solid var(--line); }
+.pill.on{ color:var(--ok); border-color:var(--ok); }
+.pill.bad{ color:var(--bad); border-color:var(--bad); }
+.pill.off{ color:var(--dim); }
+.header-btns{ display:flex; gap:4px; margin-left:auto; flex-wrap:wrap; }
+.btn{ background:#142338; color:var(--txt); border:1px solid var(--line); border-radius:4px; padding:4px 8px; font-size:11px; cursor:pointer; }
+.btn.ok{ border-color:var(--ok); color:var(--ok); }
+.btn.danger{ border-color:var(--bad); color:var(--bad); }
+main{ display:grid; grid-template-columns:1fr 280px; gap:6px; padding:6px; height:calc(100vh - 46px); }
+#viewport{ position:relative; overflow:hidden; border-radius:6px; background:#87ceeb; width:100%; height:100%; }
+#viewport canvas{ display:block; width:100% !important; height:100% !important; }
+/* Mobile Touch Overlay */
+#touchControls{ position:absolute; inset:0; pointer-events:none; display:flex; justify-content:space-between; align-items:flex-end; padding:20px; z-index:10; }
+.touch-zone{ width:120px; height:120px; border-radius:60px; background:rgba(14,23,36,0.45); border:2px dashed rgba(57,197,255,0.4); position:relative; pointer-events:auto; touch-action:none; }
+.touch-knob{ width:50px; height:50px; border-radius:25px; background:rgba(57,197,255,0.7); position:absolute; top:35px; left:35px; pointer-events:none; box-shadow:0 0 10px rgba(57,197,255,0.5); }
+.touch-label{ position:absolute; bottom:-18px; width:100%; text-align:center; font-size:9px; color:#fff; text-shadow:0 1px 2px #000; font-family:Consolas,monospace; }
+.side{ display:flex; flex-direction:column; gap:6px; }
+.panel{ background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:6px; text-align:center; }
+.gauges{ display:grid; grid-template-columns:1fr 1fr; gap:2px; margin-top:4px; }
+.sticks{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; }
+.stick-wrap{ text-align:center; }
+.lbl{ font-size:9px; color:var(--dim); }
+.row{ display:flex; align-items:center; gap:6px; margin-top:4px; }
+.bar{ flex:1; height:8px; background:#060b12; border-radius:4px; overflow:hidden; border:1px solid var(--line); }
+#battFill{ height:100%; width:90%; background:var(--ok); }
+@media (max-width: 800px) {
+  main{ grid-template-columns:1fr; grid-template-rows:1fr auto; }
+  .side{ display:none; } /* Prioritize 3D cockpit view on small mobile screens */
+}
