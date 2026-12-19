@@ -103,14 +103,14 @@
       model-based fault diagnosis and PDF / CSV / Excel engineering reports.
     </p>
     <div class="cta">
-      <a id="link-download" class="btn primary" href="#">Download latest release</a>
+      <a id="link-download" class="btn primary" href="AERO-TWIN-AI_v1.0.0.zip" download>Download the project (ZIP)</a>
       <a id="link-repo" class="btn ghost" href="#">View source on GitHub</a>
       <a id="link-pages" class="btn ghost" href="#quickstart">Quick start</a>
     </div>
     <div class="note">
-      <b>Mobile note:</b> this page works on phones and tablets, but the application itself is a Windows
-      desktop program (PySide6) — it cannot run inside a mobile browser. On mobile you can browse the project,
-      read the docs and download the release; run it on a Windows PC.
+      <b>Mobile note:</b> this page works on phones and tablets, but the application itself is a desktop
+      program (PySide6) — it cannot run inside a mobile browser. On mobile you can browse the project,
+      read the docs and download the ZIP; run it on Windows, Linux or macOS with Python 3.11.
     </div>
   </section>
 
@@ -139,21 +139,21 @@
   </section>
 
   <section id="quickstart">
-    <h2 class="section">Quick start (Windows, Python 3.11)</h2>
+    <h2 class="section">Quick start (Windows, Linux or macOS · Python 3.11)</h2>
     <p class="section-sub">The NASA C-MAPSS archive and the trained model binaries are not redistributed; both are regenerated locally.</p>
-<pre><span class="c"># 1. clone the repository</span>
-git clone https://github.com/&lt;your-user&gt;/AERO-TWIN-AI.git
+<pre><span class="c"># 1. download and unpack the ZIP, then enter the folder</span>
 cd AERO-TWIN-AI
 
-<span class="c"># 2. create the environment</span>
+<span class="c"># 2a. Windows: double-click "Launch AERO-TWIN AI.bat"  - or:</span>
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe main.py
+
+<span class="c"># 2b. Linux / macOS:</span>
+./launch_aero_twin.sh
 
 <span class="c"># 3. (optional) put NASA C-MAPSS files in data/raw/CMAPSS and train the models</span>
-.venv\Scripts\python.exe -m ml.train
-
-<span class="c"># 4. run the dashboard</span>
-.venv\Scripts\python.exe main.py</pre>
+.venv\Scripts\python.exe -m ml.train</pre>
   </section>
 
   <section id="validation">
@@ -191,7 +191,6 @@ python -m venv .venv
     var repo = 'https://github.com/' + owner + '/' + repoName;
     document.getElementById('link-repo').href = repo;
     document.getElementById('nav-repo').href = repo;
-    document.getElementById('link-download').href = repo + '/releases/latest';
   })();
 </script>
 </body>
